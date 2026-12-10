@@ -2,12 +2,7 @@ import unittest
 import tempfile
 import os
 
-import unittest
-import tempfile
-import os
-
-from buget_manager import Transaction, BudgetManager
-
+from budget_manager import Transaction, BudgetManager
 
 class TestBudgetManager(unittest.TestCase):
 
